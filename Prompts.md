@@ -32,10 +32,10 @@ Prompts 是 MCP 协议中的交互式模板功能，允许 AI 助手通过结构
 ```
 用户: 使用配置连接 prompt
 AI: 我检测到当前目录是一个 Git 仓库：
-    - Owner: Kysion
+    - Owner: your-org
     - Repo: my-project
-    - Server: https://gitea.ktyun.cc
-    
+    - Server: https://your-gitea-server.com
+
     是否使用这些信息配置连接？
 ```
 
@@ -72,7 +72,7 @@ AI: 是否需要添加标签？当前仓库有以下标签：
 用户: bug
 AI: Issue 已创建！
     #42: 登录页面样式错乱
-    https://gitea.ktyun.cc/Kysion/my-project/issues/42
+    https://your-gitea-server.com/your-org/my-project/issues/42
 ```
 
 ### 3. 创建 PR (gitea-mcp-tool:创建PR)
@@ -110,7 +110,7 @@ AI: 请输入 PR 标题：
 用户: feat: 优化登录页面 UI
 AI: Pull Request 已创建！
     #15: feat: 优化登录页面 UI
-    https://gitea.ktyun.cc/Kysion/my-project/pulls/15
+    https://your-gitea-server.com/your-org/my-project/pulls/15
 ```
 
 ### 4. 初始化项目看板 (gitea-mcp-tool:初始化项目看板)
@@ -146,7 +146,7 @@ AI: 是否创建默认列？
 AI: 项目看板已创建！
     Sprint 2024-Q1
     - 已创建 3 个列
-    https://gitea.ktyun.cc/Kysion/my-project/projects/1
+    https://your-gitea-server.com/your-org/my-project/projects/1
 ```
 
 ## 如何使用 Prompts

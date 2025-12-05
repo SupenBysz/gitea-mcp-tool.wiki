@@ -21,24 +21,12 @@ npm install -g gitea-mcp-tool
 - `gitea-mcp` - MCP 服务器
 - `keactl` - CLI 命令行工具
 
-### 方式二：快速安装脚本
-
-```bash
-curl -fsSL https://gitea.ktyun.cc/Kysion/entai-gitea-mcp/raw/branch/main/install-quick.sh | bash
-```
-
-此脚本会自动：
-1. 检测系统环境
-2. 下载最新版本
-3. 安装到 `~/.gitea-mcp` 目录
-4. 添加到系统 PATH
-
-### 方式三：从源码构建
+### 方式二：从源码构建
 
 ```bash
 # 克隆仓库
-git clone https://gitea.ktyun.cc/Kysion/entai-gitea-mcp.git
-cd entai-gitea-mcp
+git clone https://github.com/SupenBysz/gitea-mcp-tool.git
+cd gitea-mcp-tool
 
 # 安装依赖
 npm install

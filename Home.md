@@ -36,4 +36,4 @@ gitea_issue_list({ state: "open" })
 
 ## 问题反馈
 
-如有问题，请 [提交 Issue](https://gitea.ktyun.cc/Kysion/entai-gitea-mcp/issues)
+如有问题，请 [提交 Issue](https://github.com/SupenBysz/gitea-mcp-tool/issues)
